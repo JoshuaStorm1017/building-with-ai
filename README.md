@@ -30,36 +30,58 @@ So the real work looks like this:
   actually needs.
 - Asking the unglamorous questions: how does this scale? Was this thought
   through ahead of time, or are we about to paint ourselves into a corner?
-  What about logging, versioning, merges, sandboxes, environments?
+  What about logging, versioning, environments, isolation?
 - Feeding the AI requirements it didn't know to ask for — over and over.
 - Catching its mistakes. It is fast, confident, and sometimes wrong.
 
-## The 90 / 10
+## The 90 / 10 — and what people get wrong about it
 
-If I'm honest about the split: **the coding was maybe 10% of it.**
+If I'm honest about the split: the coding — the actual *syntax* — was maybe 10%
+of it. That 10% used to be a huge bottleneck. For a small operation, the time
+and cost of writing software was often the entire reason "build it yourself"
+was off the table. Removing it genuinely changes what is possible. That is not
+a small thing.
 
-And here's the nuance — that 10% used to be a *huge* bottleneck. For a small
-operation, the cost and time of writing the software was often the entire
-reason "build it yourself" was off the table. Removing that genuinely changes
-what is possible. It is not a small thing.
+But here is what I want to be precise about, because it is easy to get wrong:
+**the other 90% is not "business vision." It is technical work.** It just isn't
+typing.
 
-But the other 90% didn't go anywhere. That 90% is judgment and vision. Nobody
-can tell you up front what will work and what won't, because every decision
-carries real tradeoffs — and in the abstract those tradeoffs look balanced.
-It's only against *your* actual situation that one of them becomes the right
-call. Seeing that, correctly, again and again, is the whole game.
+Coding was never the engineering — it was the *manual labor* of engineering.
+The thinking was always the engineering, and the thinking is all still here:
 
-The winners here aren't the ones who can code. They're the ones who make the
-right calls, decision after decision, all the way down.
+- Knowing how the pieces fit, what depends on what, where it breaks under load.
+- Seeing the failure before it happens — the race, the bad merge, the migration
+  that isn't safe.
+- Knowing what to even *ask about*: versioning, environments, logging,
+  isolation; what is good-enough-for-now versus what has to scale.
+- Reading the output and judging whether it is *right* — not just whether it runs.
+
+None of that is product taste. It is pure technical reasoning. So the honest
+version is the opposite of "I don't write code anymore, so I'm less technical."
+The rote part got stripped out. What is left is *more* concentrated technical
+thinking — higher altitude, faster cadence, no filler.
+
+**AI killed syntax. It didn't kill engineering — it distilled it.**
+
+It is also why this isn't something just anyone can pick up. A fast, confident
+builder with no instinct for how systems fail will produce a fast, confident
+mess. The entire value of the human is the critical, technical judgment sitting
+on top of it — deciding, checking, steering.
 
 ## The honest version
 
 AI took down the wall. It didn't take away the work — it *moved* it. Less
-typing, more deciding. Less "can this be built," more "should it, this way,
-now."
+typing, more deciding. Less "can this be built," more "should it, this way, now."
 
-A motivated person with judgment can build what used to take a team — as long
-as they stay in the loop, and understand that the loop *is* the job.
+Every decision carries real tradeoffs, and in the abstract they look balanced.
+It is only against *your* actual situation that one becomes the right call.
+Seeing that, correctly, again and again, is the whole game. The winners here
+aren't the ones who can code — they're the ones who reason well, call after
+call, all the way down.
+
+A motivated person with real technical judgment can build what used to take a
+team — as long as they stay in the loop, and understand that the loop *is* the
+job.
 
 That's the work now. And honestly? It's a good one.
 
