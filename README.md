@@ -13,45 +13,55 @@ subscriptions, building custom software to do those same jobs — shaped to
 exactly how the business actually works. Not to sell it, at least not yet. Just
 to own it outright. Rented software, replaced by something built for the job.
 
-## What it's taught me
+## What it's actually like
 
-The thing I keep coming back to: **the technical bottleneck is mostly gone.**
+The hype version is "describe an app, get an app." That is not what this is.
 
-Not long ago, "build your own version of the software you pay for" was a
-fantasy for a small operation — it meant a team, months of runway, a budget
-that didn't exist. Now a real multi-module platform — auth, a database, a
-customer-facing portal, the works — comes together in a focused day, with AI
-doing the heavy lifting.
+It's a constant back-and-forth — and most of the time I'm not the developer in
+the room. I'm the **demanding stakeholder, the product owner, and the business
+analyst, all at once.** The AI will write the code, but it does not understand
+the business well enough to know what *should* be built. It needs requirements,
+context, and correction — continuously. That part is entirely on the human.
 
-But here's the part the hype skips: **it does not build itself.**
+So the real work looks like this:
 
-What actually fills the hours isn't typing code. It's:
+- Thinking out the system architecture before a line is written.
+- Deciding what's good enough for an MVP *now* versus what the long-term plan
+  actually needs.
+- Asking the unglamorous questions: how does this scale? Was this thought
+  through ahead of time, or are we about to paint ourselves into a corner?
+  What about logging, versioning, merges, sandboxes, environments?
+- Feeding the AI requirements it didn't know to ask for — over and over.
+- Catching its mistakes. It is fast, confident, and sometimes wrong.
 
-- **Steering.** Deciding what to build, in what order, and — just as often —
-  what *not* to build.
-- **Catching the mistakes.** The AI is fast, confident, and sometimes wrong.
-  It will overstate what it finished, run two jobs into a collision, leave a
-  stale cache, half-complete a refactor. You verify everything. Trust, then check.
-- **The mundane work.** Standing up databases, auth, hosting, accounts,
-  environments, migrations — the boring real-world plumbing no model does for you.
-- **Judgment.** Knowing that "it compiles" isn't "it works." That a prototype
-  isn't production. That ambition needs a seatbelt, not a brake.
+## The 90 / 10
 
-The bottleneck moved. It used to be *capability* — could this even be built.
-Now it's *attention* — can a human steer it, check it, wire it up, and decide
-well. The work didn't vanish. It changed shape: less digging, more piloting.
+If I'm honest about the split: **the coding was maybe 10% of it.**
+
+And here's the nuance — that 10% used to be a *huge* bottleneck. For a small
+operation, the cost and time of writing the software was often the entire
+reason "build it yourself" was off the table. Removing that genuinely changes
+what is possible. It is not a small thing.
+
+But the other 90% didn't go anywhere. That 90% is judgment and vision. Nobody
+can tell you up front what will work and what won't, because every decision
+carries real tradeoffs — and in the abstract those tradeoffs look balanced.
+It's only against *your* actual situation that one of them becomes the right
+call. Seeing that, correctly, again and again, is the whole game.
+
+The winners here aren't the ones who can code. They're the ones who make the
+right calls, decision after decision, all the way down.
 
 ## The honest version
 
-This isn't "AI replaced the developer." It's closer to this: **a motivated
-person with judgment can now build what used to take a team — as long as they
-stay in the loop.**
+AI took down the wall. It didn't take away the work — it *moved* it. Less
+typing, more deciding. Less "can this be built," more "should it, this way,
+now."
 
-AI took down the wall. It didn't take away the work. And it didn't remove the
-need for someone who understands the business, owns the outcome, and will do
-the unglamorous parts.
+A motivated person with judgment can build what used to take a team — as long
+as they stay in the loop, and understand that the loop *is* the job.
 
-That's the job now. And honestly? It's a good one.
+That's the work now. And honestly? It's a good one.
 
 ---
 
